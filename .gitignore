@@ -1,0 +1,7 @@
+.ufbt/
+build/
+*.o
+tests/bin/
+__pycache__/
+dist/debug/
+.vscode/
