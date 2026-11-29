@@ -1,0 +1,16 @@
+App(
+    appid="xbox_remote",
+    name="Xbox Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="xbox_remote_app",
+    requires=["gui", "infrared", "notification"],
+    stack_size=2 * 1024,
+    fap_icon="icon.png",
+    fap_category="Infrared",
+    fap_version="1.0",
+    fap_author="Zachary Pena",
+    fap_weburl="https://github.com/zack-dev1-FBA/flipper-xbox-remote",
+    fap_description="Xbox media remote: every button, hold-to-repeat",
+    # Listed explicitly so the host-side tests are not compiled into the app.
+    sources=["xbox_remote.c", "xr_draw.c", "xr_keymap.c", "xr_signals.c"],
+)
